@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090c">
+  <title>VENOM AUTO | Supercar Collection</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#home">
+      <span>VENOM</span>AUTO
+      <small>DRIVE YOUR PASSION</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="mainNav">
+      <a href="#home">หน้าแรก</a>
+      <a href="#collection">รถทั้งหมด</a>
+      <a href="#services">บริการ</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+
+    <a href="#collection" class="button nav-button">เลือกชมรถ ↗</a>
+  </div>
+</header>
+
+<main>
+<section class="hero container" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">PREMIUM AUTOMOTIVE COLLECTION</p>
+    <h1>MORE THAN<br>A <span>CAR.</span><br>IT'S A STATEMENT.</h1>
+    <p class="hero-description">
+      สัมผัสเสน่ห์ของยนตรกรรมสมรรถนะสูง
+      คัดสรรรถสปอร์ตและซูเปอร์คาร์สำหรับคนรักรถ
+    </p>
+    <div class="hero-buttons">
+      <a href="#collection" class="button">สำรวจรถทั้งหมด ↗</a>
+      <a href="#about" class="text-link">รู้จักเรา →</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>16</strong><span>รุ่นรถที่คัดสรร</span></div>
+      <div><strong>VENOM</strong><span>DRIVE YOUR PASSION</span></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85"
+      alt="รถสปอร์ต">
+    <div class="image-caption">
+      <span>VENOM AUTO COLLECTION</span>
+      <h2>BUILT FOR THE BOLD.</h2>
+    </div>
+  </div>
+</section>
+
+<section class="highlights container">
+  <div><strong>16+</strong><span>รถยนต์ในคอลเลกชัน</span></div>
+  <div><strong>PREMIUM</strong><span>คุณภาพและดีไซน์</span></div>
+  <div><strong>SPORT</strong><span>ความหลงใหลในรถยนต์</span></div>
+</section>
+
+<section class="section container" id="collection">
+  <div class="section-heading">
+    <p class="eyebrow">THE GARAGE / 2026</p>
+    <h2>THE <span>COLLECTION</span></h2>
+    <p class="muted">เลือกรถยนต์รุ่นที่คุณชื่นชอบ</p>
+  </div>
+
+  <div class="filters">
+    <input id="searchInput" type="search"
+      placeholder="ค้นหารุ่นรถหรือยี่ห้อ...">
+
+    <select id="brandFilter">
+      <option value="">ทุกแบรนด์</option>
+    </select>
+
+    <select id="sortFilter">
+      <option value="featured">รายการแนะนำ</option>
+      <option value="az">ชื่อ A-Z</option>
+      <option value="za">ชื่อ Z-A</option>
+    </select>
+  </div>
+
+  <div class="car-grid" id="carGrid"></div>
+
+  <div class="empty-state" id="emptyState" hidden>
+    ไม่พบรถที่ค้นหา
+  </div>
+
+  <p class="disclaimer">
+- ภาพประกอบใช้เพื่อการนำเสนอ รายละเอียดและสถานะจำหน่าย
+    กรุณาตรวจสอบกับผู้ขายก่อนตัดสินใจ
+  </p>
+</section>
+
+<section class="services-section section" id="services">
+  <div class="container">
+    <p class="eyebrow">WHY VENOM AUTO</p>
+    <h2>MORE THAN <span>BUYING.</span></h2>
+
+    <div class="service-grid">
+      <article>
+        <div class="service-icon">✦</div>
+        <h3>Curated Collection</h3>
+        <p>รวบรวมรถสปอร์ตและซูเปอร์คาร์หลากหลายรุ่น</p>
+      </article>
+
+      <article>
+        <div class="service-icon">⌖</div>
+        <h3>Personal Consultation</h3>
+        <p>สอบถามรายละเอียดรถรุ่นที่คุณสนใจ</p>
+      </article>
+
+      <article>
+        <div class="service-icon">◇</div>
+        <h3>Passion For Cars</h3>
+        <p>ใส่ใจในดีไซน์และเอกลักษณ์ของรถแต่ละรุ่น</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about-section section container" id="about">
+  <div class="about-art">
+    <span>V</span>
+    <h2>DRIVE YOUR<br>PASSION</h2>
+  </div>
+
+  <div class="about-copy">
+    <p class="eyebrow">OUR STORY</p>
+    <h2>THE PASSION<br>BEHIND <span>THE DRIVE.</span></h2>
+    <p>
+      VENOM AUTO เกิดจากความหลงใหลในรถยนต์
+      เรารวบรวมรถสปอร์ตและซูเปอร์คาร์หลากหลายรุ่น
+      เพื่อให้คนรักรถสามารถเลือกชมรถที่ชื่นชอบได้ในที่เดียว
+    </p>
+  </div>
+</section>
+
+<section class="contact-section section" id="contact">
+  <div class="container contact-layout">
+    <div>
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>LET'S TALK<br><span>ABOUT CARS.</span></h2>
+      <p class="muted">
+        สนใจรถรุ่นไหน สามารถกรอกข้อมูลเพื่อสร้างข้อความสอบถามได้
+      </p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <label>ชื่อผู้ติดต่อ
+        <input id="customerName" required maxlength="80"
+          placeholder="ชื่อของคุณ">
+      </label>
+
+      <label>เบอร์โทรศัพท์
+        <input id="customerPhone" type="tel" required maxlength="25"
+          placeholder="เบอร์โทรศัพท์">
+      </label>
+
+      <label class="full-width">รถที่สนใจ
+        <select id="customerCar">
+          <option value="">เลือกรุ่นรถ</option>
+        </select>
+      </label>
+
+      <label class="full-width">ข้อความเพิ่มเติม
+        <textarea id="customerMessage" rows="4"
+          placeholder="รายละเอียดเพิ่มเติม"></textarea>
+      </label>
+
+      <button type="submit" class="button full-width">
+        สร้างข้อความสอบถาม ↗
+      </button>
+
+      <p id="formMessage" class="form-message full-width">
+        ระบบจะสร้างข้อความให้คัดลอกไปส่งต่อ
+      </p>
+
+      <div id="formOutput" class="full-width" hidden>
+        <textarea id="generatedMessage" readonly></textarea>
+        <button type="button" id="copyMessage"
+          class="button button-outline">คัดลอกข้อความ</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <a class="logo" href="#home"><span>VENOM</span>AUTO</a>
+    <p>© <span id="currentYear"></span> VENOM AUTO. ALL RIGHTS RESERVED.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
